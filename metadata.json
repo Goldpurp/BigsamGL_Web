@@ -1,0 +1,6 @@
+{
+  "name": "BiGSAM Global Logistics",
+  "description": "Enterprise-grade intermodal cargo routing, satellite container telemetry tracking, and dynamic pricing concierge dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

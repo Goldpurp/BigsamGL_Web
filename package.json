@@ -1,0 +1,42 @@
+{
+  "name": "bigsam-global-logistics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "npm@11.16.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "npm run dev:local",
+    "dev:local": "vite --mode development --port=3001 --host=127.0.0.1",
+    "dev:lan": "vite --mode development --port=3001 --host=0.0.0.0",
+    "build": "npm run build:production",
+    "build:local": "tsc --noEmit && vite build --mode development --outDir dist-local",
+    "build:production": "tsc --noEmit && vite build --mode production --outDir dist",
+    "preview": "npm run preview:production",
+    "preview:production": "vite preview --mode production --host=127.0.0.1 --port=4173",
+    "clean": "rm -rf dist dist-local server.js",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run lint && npm run build:local && npm run build:production"
+  },
+  "dependencies": {
+    "lucide-react": "1.23.0",
+    "motion": "12.42.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.2",
+    "@types/node": "24.10.4",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "tailwindcss": "4.3.2",
+    "typescript": "7.0.2",
+    "vite": "8.1.4",
+    "vitest": "^4.0.18"
+  }
+}

@@ -1,0 +1,38 @@
+/* src/styles/services.css */
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* Rating component */
+.rating-container {
+  display: flex;
+  gap: 0.25rem;
+}
+.star {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #555;
+  cursor: pointer;
+}
+.star.filled {
+  color: #ffb400;
+}
+
+/* General button styling */
+button {
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .glass-panel {
+    padding: 1rem;
+  }
+}
